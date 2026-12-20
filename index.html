@@ -1,2 +1,318 @@
+
 <!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ORBITA AI - Everything, Powered by AI">
+<title>ORBITA AI | Your Intelligent World</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #080d1c;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 20px;
+  background: #111a32;
+  border-bottom: 1px solid #293454;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #a995ff;
+  font-size: 27px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.menu {
+  color: #c5c9e5;
+  font-size: 12px;
+}
+
+main {
+  max-width: 1000px;
+  margin: auto;
+  padding: 22px;
+}
+
+.hero {
+  padding: 35px 25px;
+  border-radius: 20px;
+  background: linear-gradient(135deg,#392c78,#153e67);
+  margin-bottom: 28px;
+}
+
+.tag {
+  display: inline-block;
+  background: #ffffff20;
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  color: #e0e4f7;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+.section-title {
+  font-size: 21px;
+  margin-bottom: 17px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 13px;
+}
+
+.card {
+  background: #141e38;
+  border: 1px solid #2a385c;
+  border-radius: 16px;
+  padding: 19px;
+  min-height: 130px;
+  transition: 0.2s;
+}
+
+.card:hover {
+  border-color: #947bff;
+  transform: translateY(-3px);
+}
+
+.card .symbol {
+  font-size: 25px;
+  margin-bottom: 13px;
+}
+
+.card h3 {
+  font-size: 15px;
+  margin-bottom: 9px;
+}
+
+.card p {
+  color: #aeb9d5;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.ai-panel {
+  margin-top: 30px;
+  padding: 22px;
+  background: #141e38;
+  border: 1px solid #2a385c;
+  border-radius: 18px;
+}
+
+.ai-panel h2 {
+  margin-bottom: 12px;
+}
+
+.ai-panel p {
+  color: #aeb9d5;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+textarea {
+  width: 100%;
+  height: 115px;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid #344568;
+  background: #0b1429;
+  color: white;
+  font-size: 14px;
+  resize: vertical;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 12px;
+  border: none;
+  border-radius: 11px;
+  background: #8267f2;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #7054df;
+}
+
+#answer {
+  margin-top: 18px;
+  color: #d4dcf4;
+  line-height: 1.7;
+  font-size: 13px;
+  white-space: pre-wrap;
+}
+
+footer {
+  text-align: center;
+  padding: 35px 15px;
+  color: #7e8ba9;
+  font-size: 12px;
+  line-height: 2;
+}
+
+@media (min-width: 650px) {
+  .grid {
+    grid-template-columns: repeat(4,1fr);
+  }
+}
+
+@media (max-width: 380px) {
+  .hero h1 {
+    font-size: 25px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">✦ ORBITA</div>
+  <div class="menu">YOUR AI WORLD</div>
+</header>
+
+<main>
+
+<section class="hero">
+  <span class="tag">EVERYTHING, POWERED BY AI</span>
+  <h1>Your Intelligent Digital World.</h1>
+  <p>
+    Welcome to ORBITA AI. Satu platform untuk membantu
+    kamu berpikir, belajar, berkarya, membangun bisnis,
+    mengelola keuangan, dan mengembangkan ide.
+  </p>
+</section>
+
+<h2 class="section-title">Explore ORBITA</h2>
+
+<section class="grid">
+
+  <div class="card">
+    <div class="symbol">✦</div>
+    <h3>AI Assistant</h3>
+    <p>Asisten pintar untuk pertanyaan, ide, informasi, dan pekerjaan.</p>
+  </div>
+
+  <div class="card">
+    <div class="symbol">◈</div>
+    <h3>Smart Planner</h3>
+    <p>Kelola jadwal, aktivitas, target, dan produktivitas.</p>
+  </div>
+
+  <div class="card">
+    <div class="symbol">◇</div>
+    <h3>Business AI</h3>
+    <p>Bantu membangun bisnis, strategi, dan pemasaran.</p>
+  </div>
+
+  <div class="card">
+    <div class="symbol">▣</div>
+    <h3>Money Manager</h3>
+    <p>Kelola pemasukan, pengeluaran, dan anggaran.</p>
+  </div>
+
+  <div class="card">
+    <div class="symbol">✎</div>
+    <h3>Writing Studio</h3>
+    <p>Buat artikel, tulisan, email, dan konten profesional.</p>
+  </div>
+
+  <div class="card">
+    <div class="symbol">文</div>
+    <h3>Global Translator</h3>
+    <p>Bantu komunikasi dalam berbagai bahasa dunia.</p>
+  </div>
+
+  <div class="card">
+    <div class="symbol">◉</div>
+    <h3>Creative Studio</h3>
+    <p>Kembangkan konsep, kreativitas, dan ide digital.</p>
+  </div>
+
+  <div class="card">
+    <div class="symbol">⚙</div>
+    <h3>AI Automation</h3>
+    <p>Rencanakan otomatisasi pekerjaan yang diizinkan.</p>
+  </div>
+
+</section>
+
+<section class="ai-panel">
+  <h2>Talk to ORBITA ✦</h2>
+  <p>
+    Tuliskan pertanyaan atau ide yang ingin kamu kembangkan.
+  </p>
+
+  <textarea id="question"
+    placeholder="Ask anything..."></textarea>
+
+  <button onclick="askOrbita()">
+    Send to ORBITA
+  </button>
+
+  <div id="answer">
+    Hello! Welcome to ORBITA AI.
+    Your intelligent world starts here.
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <strong>✦ ORBITA AI</strong><br>
+  Everything, Powered by AI.<br>
+  © 2026 ORBITA. All rights reserved.
+</footer>
+
+<script>
+function askOrbita() {
+  const question =
+    document.getElementById("question").value.trim();
+
+  const answer =
+    document.getElementById("answer");
+
+  if (!question) {
+    answer.textContent =
+      "Please write your question first.";
+    return;
+  }
+
+  answer.textContent =
+    "Your message:\n" + question +
+    "\n\nThank you for using ORBITA AI!" +
+    "\nThis is currently a prototype. " +
+    "Real AI connection will be added in the next development stage.";
+}
+</script>
+
+</body>
 </html>
